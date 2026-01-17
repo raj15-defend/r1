@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Trade</title>
+  <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+  <header><h1>Trade Stocks</h1></header>
+
+  <nav>
+    <a href="dashboard.html">Home</a>
+    <a href="trade.html">Trade</a>
+    <a href="portfolio.html">Portfolio</a>
+    <a href="index.html">Logout</a>
+  </nav>
+
+  <div class="container">
+    <form action="/trade" method="post">
+      <h2>Buy / Sell Stock</h2>
+      <input type="text" name="stockName" placeholder="Enter Stock Name">
+      <input type="number" name="quantity" placeholder="Enter Quantity">
+      <button class="btn">Buy</button>
+      <button class="btn">Sell</button>
+    </form>
+  </div>
+</body>
+</html>

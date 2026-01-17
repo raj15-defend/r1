@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Virtual Wallet - Trading Simulation</title>
+  <link rel="stylesheet" href="style1.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css">
+</head>
+<body>
+  <header><h1>Virtual Wallet</h1></header>
+  
+  <nav>
+    <a href="dashboard.html">Home</a>
+    <a href="trade.html">Trade</a>
+    <a href="portfolio.html">Portfolio</a>
+    <a href="wallet.html" style="background: #00c6ff; color: #000;">Wallet</a>
+    <a href="index.html">Logout</a>
+  </nav>
+
+  <div class="container">
+    <div style="text-align: center; margin-bottom: 30px;">
+        <i class="fas fa-wallet" style="font-size: 50px; color: #00c6ff;"></i>
+        <h2 style="margin-top: 10px;">Available Balance</h2>
+        <h1 style="font-size: 48px; color: #00ff88;">₹ <span id="balance">50,000.00</span></h1>
+    </div>
+
+    <hr style="border: 0.5px solid rgba(255,255,255,0.1); margin: 20px 0;">
+
+    <form id="addFundsForm">
+      <h2>Add Virtual Funds</h2>
+      <p style="text-align: center; font-size: 14px; color: #ccc; margin-bottom: 10px;">
+        Practice with virtual money to build your skills.
+      </p>
+      
+      <label>Amount to Add (₹):</label>
+      <input type="number" id="fundAmount" placeholder="e.g. 10000" required min="1">
+      
+      <button class="btn" type="submit" style="width: 100%;">Add Funds</button>
+    </form>
+  </div>
+
+  <div class="container">
+      <h2>Recent Wallet Activity</h2>
+      <table>
+          <tr>
+              <th>Date</th>
+              <th>Type</th>
+              <th>Amount</th>
+              <th>Status</th>
+          </tr>
+          <tr>
+              <td>15-Jan-2026</td>
+              <td>Initial Deposit</td>
+              <td style="color: #00ff88;">+₹50,000</td>
+              <td>Completed</td>
+          </tr>
+      </table>
+  </div>
+
+  <script>
+      // Simple logic to simulate adding funds locally
+      const form = document.getElementById('addFundsForm');
+      const balanceDisplay = document.getElementById('balance');
+
+      form.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const amount = parseFloat(document.getElementById('fundAmount').value);
+          const currentBalance = parseFloat(balanceDisplay.innerText.replace(/,/g, ''));
+          
+          const newBalance = currentBalance + amount;
+          balanceDisplay.innerText = newBalance.toLocaleString('en-IN', { minimumFractionDigits: 2 });
+          
+          alert(`Successfully added ₹${amount} to your virtual wallet!`);
+          form.reset();
+      });
+  </script>
+</body>
+</html>

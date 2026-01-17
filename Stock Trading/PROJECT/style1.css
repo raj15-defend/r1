@@ -1,0 +1,138 @@
+/* ---------- Global Styling ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(-29deg, rgb(5 5 66) 0%, rgb(5 19 31) 22%, rgb(5 16 31)80%, rgb(66 3 44)100%);
+  min-height: 100vh;
+  color: #fff;
+}
+
+/* ---------- Header ---------- */
+header {
+  background: linear-gradient(-29deg, rgb(5 5 66) 0%, rgb(5 19 31) 22%, rgb(5 16 31)80%, rgb(66 3 44)100%);
+  padding: 20px;
+  backdrop-filter: blur(8px);
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+
+header h1 {
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* ---------- Navigation ---------- */
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  background: linear-gradient(-29deg, rgb(5 5 66) 0%, rgb(5 19 31) 22%, rgb(5 16 31)80%, rgb(66 3 44)100%);
+  padding: 10px;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 16px;
+  border-radius: 25px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  background: #00c6ff;
+  color: #000;
+  transform: scale(1.05);
+}
+
+/* ---------- Container ---------- */
+.container {
+  width: 80%;
+  margin: 40px auto;
+  background: linear-gradient(-29deg, rgb(5 5 66) 0%, rgb(5 19 31) 22%, rgb(5 16 31)80%, rgb(66 3 44)100%);
+  padding: 30px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+h2 {
+  margin-bottom: 20px;
+  font-size: 26px;
+  text-align: center;
+}
+
+/* ---------- Form Inputs ---------- */
+form input, form select {
+  width: 100%;
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+}
+
+form label {
+  font-size: 18px;
+  display: block;
+  margin-top: 10px;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  padding: 10px 25px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 16px;
+  background: #00c6ff;
+  color: black;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #02a3d4;
+  transform: scale(1.05);
+}
+
+/* ---------- Tables ---------- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+table th {
+  background: linear-gradient(-29deg, rgb(5 5 66) 0%, rgb(5 19 31) 22%, rgb(5 16 31)80%, rgb(66 3 44)100%);
+  padding: 14px;
+  font-size: 18px;
+}
+
+table td {
+  background:linear-gradient(-29deg, rgb(5 5 66) 0%, rgb(5 19 31) 22%, rgb(5 16 31)80%, rgb(66 3 44)100%);
+  padding: 12px;
+  text-align: center;
+  font-size: 16px;
+}
+
+table tr:hover {
+  background: rgba(255,255,255,0.15);
+  transition: 0.3s;
+}
+
+/* ---------- Buy/Sell Buttons in Table ---------- */
+table .btn {
+  padding: 6px 12px;
+  font-size: 14px;
+  margin: 2px;
+}
